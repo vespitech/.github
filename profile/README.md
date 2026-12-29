@@ -16,7 +16,7 @@
 
 VespiTech Ltd is the company behind **Game Oracle** and **Off The Map Games**.
 
-| | |
+| Name | What it is |
 |---|---|
 | **[Game Oracle](https://www.game-oracle.com)** | Market research for Steam game developers: discover, validate and design your game. |
 | **Off The Map Games** | Our game development studio. |
